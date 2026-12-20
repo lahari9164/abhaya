@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7545a5">
+  <title>Abhaya | Your Safety, Your Strength</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <div id="welcomeScreen" class="welcome-screen">
+    <div class="welcome-content">
+      <div class="welcome-logo">✿</div>
+      <h1>ABHAYA</h1>
+      <p class="welcome-tagline">Your safety. Your strength.</p>
+      <div class="welcome-divider"></div>
+      <h2>Welcome to Abhaya.</h2>
+      <p class="welcome-description">
+        A safer space, wherever life takes you.
+        Your safety matters, and help is always just a tap away.
+      </p>
+      <button id="getStarted" class="primary-btn">Get Started →</button>
+      <p class="welcome-footer">Made with ♡ for every woman.</p>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <div>
+      <h1>Abhaya <span>✿</span></h1>
+      <p>Your safety. Your strength.</p>
+    </div>
+    <button id="homeButton" class="home-icon" aria-label="Go to home">⌂</button>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="navigation">
+    <button class="nav-btn active" data-page="home">Home</button>
+    <button class="nav-btn" data-page="contacts">Contacts</button>
+    <button class="nav-btn" data-page="tips">Safety Tips</button>
+  </nav>
+
+  <main>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+      <div class="welcome-card">
+        <h2>Hello, stay safe! 💜</h2>
+        <p>Your emergency support is just a tap away.</p>
+      </div>
+
+      <div class="sos-container">
+        <p class="sos-caption">IN AN EMERGENCY?</p>
+        <button id="sosButton" class="sos-button" aria-label="Start SOS emergency">
+          SOS
+        </button>
+        <p class="sos-subtitle">Tap for emergency assistance</p>
+      </div>
+
+      <div class="quick-actions">
+        <button id="sirenButton" class="action-card">
+          <span>🔊</span>
+          <strong id="sirenText">Activate Siren</strong>
+          <small>Play an alert sound</small>
+        </button>
+
+        <button id="fakeCallButton" class="action-card">
+          <span>📞</span>
+          <strong>Fake Call</strong>
+          <small>Simulate an incoming call</small>
+        </button>
+      </div>
+
+      <div class="helpline-card">
+        <h3>Emergency Helplines</h3>
+        <a href="tel:112">112 – National Emergency</a>
+        <a href="tel:181">181 – Women Helpline</a>
+        <a href="tel:1091">1091 – Women Police Helpline</a>
+        <a href="tel:100">100 – Police</a>
+        <p>Tap a number to open your phone dialler.</p>
+      </div>
+
+      <div class="info-note">
+        <strong>Remember:</strong> Abhaya is a prototype. In a real emergency,
+        contact emergency services directly.
+      </div>
+    </section>
+
+    <!-- CONTACTS PAGE -->
+    <section id="contacts" class="page">
+      <div class="section-heading">
+        <h2>Trusted Contacts</h2>
+        <p>Add people you trust and may want to contact during an emergency.</p>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <label for="contactName">Contact Name</label>
+        <input id="contactName" type="text" placeholder="Enter name" maxlength="50" required>
+
+        <label for="contactPhone">Phone Number</label>
+        <input id="contactPhone" type="tel" placeholder="10-digit mobile number"
+          inputmode="numeric" maxlength="15" required>
+
+        <button type="submit" class="primary-btn" id="saveContactButton">
+          Add Contact
+        </button>
+      </form>
+
+      <div id="contactList" class="contact-list"></div>
+    </section>
+
+    <!-- SAFETY TIPS PAGE -->
+    <section id="tips" class="page">
+      <div class="section-heading">
+        <h2>Safety Tips 💜</h2>
+        <p>A few simple habits that can help you stay prepared.</p>
+      </div>
+
+      <div class="tip-card">
+        <span>📍</span>
+        <div>
+          <h3>Share Your Location</h3>
+          <p>When appropriate, share your journey details with someone you trust.</p>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <span>📱</span>
+        <div>
+          <h3>Keep Your Phone Charged</h3>
+          <p>Carry a charged phone and keep important emergency numbers accessible.</p>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <span>🚶‍♀️</span>
+        <div>
+          <h3>Plan Your Journey</h3>
+          <p>Know your route and use familiar, well-populated public areas when possible.</p>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <span>👥</span>
+        <div>
+          <h3>Stay Connected</h3>
+          <p>Let someone you trust know when you expect to reach your destination.</p>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <span>☎️</span>
+        <div>
+          <h3>Know Emergency Numbers</h3>
+          <p>Remember 112, India's national emergency number.</p>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <span>💜</span>
+        <div>
+          <h3>Trust Your Instincts</h3>
+          <p>You can leave an uncomfortable situation and seek help without needing to explain yourself.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SOS CONFIRMATION MODAL -->
+  <div id="sosModal" class="modal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeSosModal" aria-label="Close">×</button>
+      <div class="modal-icon">🚨</div>
+      <h2>Emergency Assistance</h2>
+      <p>Would you like to prepare an SOS alert for your trusted contacts?</p>
+      <p class="modal-note">Your location may be shared in the prepared message. You will review and send it yourself.</p>
+      <button id="confirmSos" class="primary-btn">Continue with SOS</button>
+      <a class="call-button" href="tel:112">Call 112</a>
+      <button id="cancelSos" class="secondary-btn">Cancel</button>
+    </div>
+  </div>
+
+  <!-- FAKE CALL SCREEN -->
+  <div id="fakeCallScreen" class="fake-call-screen">
+    <div class="call-avatar">☎</div>
+    <h2>Incoming Call</h2>
+    <p>Unknown Caller</p>
+    <p class="call-subtitle">Simulation only — no real call is being made.</p>
+    <div class="call-controls">
+      <button id="declineCall" class="decline-btn">✕</button>
+      <button id="acceptCall" class="accept-btn">✓</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Abhaya | Women's Safety & Emergency Support</p>
+    <small>A student project prototype. Not a replacement for emergency services.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
